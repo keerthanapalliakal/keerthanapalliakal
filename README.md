@@ -1,4 +1,4 @@
-# Hi, I'm Keerthana Palliyakal 👋
+# Hi, I'm Keerthana Palliakal 👋
 
 ### Data Scientist | Machine Learning Engineer | Deep Learning | NLP
 
